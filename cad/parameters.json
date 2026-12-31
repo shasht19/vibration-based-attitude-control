@@ -1,0 +1,10 @@
+{
+  "bus_mm": {"length": 1640, "width": 1270, "height": 1770},
+  "wing_mm": {"length": 8300, "width": 2300, "thickness": 30},
+  "mount_mm": {"length": 730, "width": 200, "height": 60, "offset_y": 0, "offset_z": 0},
+  "mass_kg": {"dry": 747.1, "each_wing": 63, "each_mount": 2},
+  "elastic_assumptions": {
+    "wing": {"E_MPa": 10000, "nu": 0.3},
+    "mount": {"E_MPa": 70000, "nu": 0.33}
+  }
+}

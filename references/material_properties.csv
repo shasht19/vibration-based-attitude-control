@@ -1,0 +1,6 @@
+component,equivalent_density_kg_m3,E_MPa,nu,basis
+spacecraft_bus,167.3920048956,,,rigid equivalent
+left_mount,228.3105022831,70000,0.33,assumed isotropic
+left_solar_array,110.0052383447,10000,0.3,assumed isotropic
+right_mount,228.3105022831,70000,0.33,assumed isotropic
+right_solar_array,110.0052383447,10000,0.3,assumed isotropic
